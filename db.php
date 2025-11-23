@@ -1,7 +1,7 @@
 <?php
 $host = "localhost";
 $user = "notesuser";
-$pass = "MyStrongPassword123!";
+$pass = "VgFPI^,jc&X^2(Ky";
 $db   = "notesdb";
 
 $conn = new mysqli($host, $user, $pass, $db);
